@@ -1,0 +1,124 @@
+/* ================= GENERAL STYLING ================= */
+
+/* Removes default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling effect */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+  /* Background image */
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1170&auto=format&fit=crop");
+
+  background-size: cover;
+  background-position: center;
+
+  /* Full screen height */
+  height: 100vh;
+
+  padding-top: 80px;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+}
+
+.hero-section p {
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ================= PRODUCTS SECTION ================= */
+.products-section {
+  background-color: #f8f9fa;
+}
+
+/* Product Card Styling */
+.product-card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Product Images */
+.product-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* ================= ABOUT SECTION ================= */
+.about-section {
+  background-color: white;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* ================= FOOTER SECTION ================= */
+.footer-section {
+  background-color: #212529;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablet Devices */
+@media (max-width: 992px) {
+  .hero-section h1 {
+    font-size: 2.8rem;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 80vh;
+    padding: 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  .product-card img {
+    height: 220px;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 576px) {
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
